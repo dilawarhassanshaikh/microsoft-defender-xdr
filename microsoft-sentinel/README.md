@@ -185,7 +185,7 @@ union SecurityIncident, SecurityAlert, DeviceProcessEvents, IdentityLogonEvents,
 
 - [Microsoft Sentinel overview](https://learn.microsoft.com/en-us/azure/sentinel/overview)
 - [Connect Microsoft Defender XDR data to Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/connect-microsoft-365-defender)
-- [The unified security operations platform](https://learn.microsoft.com/en-us/unified-secops-platform/overview)
+- [Connect Microsoft Sentinel to the Defender portal](https://learn.microsoft.com/en-us/azure/sentinel/microsoft-sentinel-onboard)
 - [Fusion correlation in Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/fusion)
-- [Microsoft Defender XDR advanced hunting schema reference](https://learn.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-schema-tables)
+- [Microsoft Defender XDR advanced hunting schema reference](https://learn.microsoft.com/en-us/defender-xdr/advanced-hunting-schema-tables)
 - [Roles and permissions in Microsoft Sentinel](https://learn.microsoft.com/en-us/azure/sentinel/roles)

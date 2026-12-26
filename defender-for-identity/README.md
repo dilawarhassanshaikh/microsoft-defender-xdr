@@ -156,6 +156,6 @@ The `bicep/main.bicep` template deploys Azure resources that complement an MDI d
 ## References
 
 - [Microsoft Defender for Identity documentation](https://learn.microsoft.com/en-us/defender-for-identity/)
-- [MDI prerequisites](https://learn.microsoft.com/en-us/defender-for-identity/prerequisites)
-- [Configure Windows Event collection](https://learn.microsoft.com/en-us/defender-for-identity/configure-windows-event-collection)
-- [gMSA accounts for MDI](https://learn.microsoft.com/en-us/defender-for-identity/directory-service-accounts)
+- [Defender for Identity v2 sensor prerequisites](https://learn.microsoft.com/en-us/defender-for-identity/deploy/prerequisites-sensor-version-2)
+- [Configure Windows Event collection](https://learn.microsoft.com/en-us/defender-for-identity/deploy/configure-windows-event-collection)
+- [gMSA accounts for MDI](https://learn.microsoft.com/en-us/defender-for-identity/deploy/directory-service-accounts)
